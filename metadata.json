@@ -1,0 +1,6 @@
+{
+  "name": "Velour — 18+ Dating & Random Chat",
+  "description": "A modern 18+ adult dating, profile discovery, and real-time random chat platform with safety moderation and privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

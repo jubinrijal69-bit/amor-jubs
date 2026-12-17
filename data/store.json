@@ -1,0 +1,276 @@
+{
+  "users": [
+    {
+      "id": "seed_elena",
+      "email": "elena.seed@velour.local",
+      "passwordHash": "0fc253d3fe8aec68d3dff3e21c078eeb680d0e13ee21b5caddca7a926a1553e1de38ed0339b664ab39b16009efa9009e6b6a1b6ca19a22fdc65c727028b3d5a0",
+      "passwordSalt": "5c7edb03ebc6926eca05d04d0b6e2ed6",
+      "name": "Elena Vance",
+      "dob": "1998-04-14",
+      "age": 28,
+      "gender": "Woman",
+      "location": "New York, NY",
+      "bio": "Architectural lighting designer who spends evenings hunting down natural wine bars, indie cinema retrospectives, and rooftop jazz.",
+      "interests": [
+        "Architecture",
+        "Natural Wine",
+        "Film",
+        "Jazz",
+        "Gallery Walks"
+      ],
+      "avatarUrl": "/src/assets/images/profile_elena_1797517314826.jpg",
+      "photos": [
+        "/src/assets/images/profile_elena_1797517314826.jpg"
+      ],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:32.026Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:32.026Z",
+      "lastActiveAt": "2026-12-17T14:28:32.026Z",
+      "isSeeded": true,
+      "likesNewMembers": true
+    },
+    {
+      "id": "seed_marcus",
+      "email": "marcus.seed@velour.local",
+      "passwordHash": "0fc253d3fe8aec68d3dff3e21c078eeb680d0e13ee21b5caddca7a926a1553e1de38ed0339b664ab39b16009efa9009e6b6a1b6ca19a22fdc65c727028b3d5a0",
+      "passwordSalt": "5c7edb03ebc6926eca05d04d0b6e2ed6",
+      "name": "Marcus Thorne",
+      "dob": "1995-08-22",
+      "age": 31,
+      "gender": "Man",
+      "location": "Brooklyn, NY",
+      "bio": "Espresso obsessive, furniture woodworker, and weekend cyclist. Always up for a spontaneous gallery opening or late-night ramen.",
+      "interests": [
+        "Specialty Coffee",
+        "Woodworking",
+        "Cycling",
+        "Design",
+        "Ramen"
+      ],
+      "avatarUrl": "/src/assets/images/profile_marcus_1797517315504.jpg",
+      "photos": [
+        "/src/assets/images/profile_marcus_1797517315504.jpg"
+      ],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:32.026Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:32.026Z",
+      "lastActiveAt": "2026-12-17T14:28:32.026Z",
+      "isSeeded": true,
+      "likesNewMembers": true
+    },
+    {
+      "id": "seed_sora",
+      "email": "sora.seed@velour.local",
+      "passwordHash": "0fc253d3fe8aec68d3dff3e21c078eeb680d0e13ee21b5caddca7a926a1553e1de38ed0339b664ab39b16009efa9009e6b6a1b6ca19a22fdc65c727028b3d5a0",
+      "passwordSalt": "5c7edb03ebc6926eca05d04d0b6e2ed6",
+      "name": "Sora Takahashi",
+      "dob": "2000-02-11",
+      "age": 26,
+      "gender": "Woman",
+      "location": "San Francisco, CA",
+      "bio": "Sound designer collecting rare Japanese city-pop vinyl and propagating too many monsteras. Looking for curious minds and warm humor.",
+      "interests": [
+        "Vinyl Records",
+        "Botany",
+        "Sound Design",
+        "Hiking",
+        "Matcha"
+      ],
+      "avatarUrl": "/src/assets/images/profile_sora_1797517316398.jpg",
+      "photos": [
+        "/src/assets/images/profile_sora_1797517316398.jpg"
+      ],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:32.026Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:32.026Z",
+      "lastActiveAt": "2026-12-17T14:28:32.026Z",
+      "isSeeded": true,
+      "likesNewMembers": true
+    },
+    {
+      "id": "seed_julian",
+      "email": "julian.seed@velour.local",
+      "passwordHash": "0fc253d3fe8aec68d3dff3e21c078eeb680d0e13ee21b5caddca7a926a1553e1de38ed0339b664ab39b16009efa9009e6b6a1b6ca19a22fdc65c727028b3d5a0",
+      "passwordSalt": "5c7edb03ebc6926eca05d04d0b6e2ed6",
+      "name": "Julian Mercer",
+      "dob": "1997-11-03",
+      "age": 29,
+      "gender": "Man",
+      "location": "Chicago, IL",
+      "bio": "Documentary photographer with a soft spot for analog cameras, rainy evening walks, and cooking homemade pasta from scratch.",
+      "interests": [
+        "35mm Film",
+        "Cooking",
+        "Travel",
+        "Live Music",
+        "Literature"
+      ],
+      "avatarUrl": "/src/assets/images/profile_julian_1797517317059.jpg",
+      "photos": [
+        "/src/assets/images/profile_julian_1797517317059.jpg"
+      ],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:32.026Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:32.026Z",
+      "lastActiveAt": "2026-12-17T14:28:32.026Z",
+      "isSeeded": true,
+      "likesNewMembers": false
+    },
+    {
+      "id": "seed_nadia",
+      "email": "nadia.seed@velour.local",
+      "passwordHash": "0fc253d3fe8aec68d3dff3e21c078eeb680d0e13ee21b5caddca7a926a1553e1de38ed0339b664ab39b16009efa9009e6b6a1b6ca19a22fdc65c727028b3d5a0",
+      "passwordSalt": "5c7edb03ebc6926eca05d04d0b6e2ed6",
+      "name": "Nadia Lindqvist",
+      "dob": "1999-06-19",
+      "age": 27,
+      "gender": "Woman",
+      "location": "Austin, TX",
+      "bio": "Marine conservation researcher splitting time between coastal fieldwork and sunlit patios. Tell me about the best meal you had this year.",
+      "interests": [
+        "Oceanography",
+        "Sailing",
+        "Mediterranean Food",
+        "Photography",
+        "Ceramics"
+      ],
+      "avatarUrl": "/src/assets/images/profile_nadia_1797517317301.jpg",
+      "photos": [
+        "/src/assets/images/profile_nadia_1797517317301.jpg"
+      ],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:32.026Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:32.026Z",
+      "lastActiveAt": "2026-12-17T14:28:32.026Z",
+      "isSeeded": true,
+      "likesNewMembers": true
+    },
+    {
+      "id": "seed_devon",
+      "email": "devon.seed@velour.local",
+      "passwordHash": "0fc253d3fe8aec68d3dff3e21c078eeb680d0e13ee21b5caddca7a926a1553e1de38ed0339b664ab39b16009efa9009e6b6a1b6ca19a22fdc65c727028b3d5a0",
+      "passwordSalt": "5c7edb03ebc6926eca05d04d0b6e2ed6",
+      "name": "Devon Cole",
+      "dob": "1994-09-28",
+      "age": 32,
+      "gender": "Man",
+      "location": "Seattle, WA",
+      "bio": "Contemporary art curator and trail runner. Equal parts museum quietude and Pacific Northwest mountain ridges.",
+      "interests": [
+        "Modern Art",
+        "Trail Running",
+        "Architecture",
+        "Tea",
+        "Vinyl Records"
+      ],
+      "avatarUrl": "/src/assets/images/profile_devon_1797517315598.jpg",
+      "photos": [
+        "/src/assets/images/profile_devon_1797517315598.jpg"
+      ],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:32.026Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:32.026Z",
+      "lastActiveAt": "2026-12-17T14:28:32.026Z",
+      "isSeeded": true,
+      "likesNewMembers": false
+    },
+    {
+      "id": "usr_4f438b1c-79b5-442d-b902-bdd7d8d370b5",
+      "email": "member.c01ff5@sandbox.velour.local",
+      "passwordHash": "7da1d48f9154734711d86d839a60066f532db5690396ddf56b8785a7259e79eead20b4289dddbd51df8fc2f1abb00d71bd4b6518658ac99ff1da8f6a9795c0bf",
+      "passwordSalt": "46e2bce044dba67403c6c4a29ac0c9e6",
+      "name": "Guest C01FF5",
+      "dob": "1997-05-15",
+      "age": 29,
+      "gender": "Non-binary",
+      "location": "New York, NY",
+      "bio": "Exploring Velour — interested in live music, art openings, late-night coffee, and meaningful conversation.",
+      "interests": [
+        "Live Music",
+        "Design",
+        "Coffee",
+        "Travel",
+        "Cinema"
+      ],
+      "avatarUrl": "",
+      "photos": [],
+      "ageVerificationStatus": "sandbox_verified",
+      "verifiedAt": "2026-12-17T14:28:41.138Z",
+      "privacy": {
+        "showOnlineStatus": true,
+        "showLocation": true,
+        "discoverable": true,
+        "allowRandomChat": true,
+        "readReceipts": true
+      },
+      "createdAt": "2026-12-17T14:28:41.138Z",
+      "lastActiveAt": "2026-12-17T14:28:41.138Z"
+    }
+  ],
+  "likes": [],
+  "matches": [
+    {
+      "id": "match_0571b561-cd33-44a7-8134-ead1604be5bf",
+      "userIds": [
+        "usr_4f438b1c-79b5-442d-b902-bdd7d8d370b5",
+        "seed_elena"
+      ],
+      "createdAt": "2026-12-17T14:28:41.138Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_8c069588-b26f-4a02-813e-7aa5890620f9",
+      "matchId": "match_0571b561-cd33-44a7-8134-ead1604be5bf",
+      "senderId": "seed_elena",
+      "recipientId": "usr_4f438b1c-79b5-442d-b902-bdd7d8d370b5",
+      "text": "Hey there — glad we matched! Are you exploring the city this weekend?",
+      "createdAt": "2026-12-17T14:28:41.138Z",
+      "readAt": null
+    }
+  ],
+  "blocks": [],
+  "reports": []
+}
